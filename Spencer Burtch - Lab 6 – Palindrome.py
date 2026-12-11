@@ -21,12 +21,16 @@ def isPalindrome(text):
 #to check if the user's input is a palindrome
 def main():
     runAgain = "yes"
+    #while loop to keep running the program until the user inputs something other than "yes" or "y"
     while runAgain.lower() in ("yes", "y"):
         userText = input("Enter a word: ")
+        #If statement to check if the user's input is a palindrome and prints the appropriate message
         if isPalindrome(userText):
             print("That is a palindrome.")
+        #Else statement to print a message if the user's input is not a palindrome.
         else:
             print("That is not a palindrome.")
+            #Runagain function that uses strip to remove any whitespace from the user's input and will check if the user wants to run the program again.
         runAgain = input("Would you like to run again? (yes/no): ").strip()
 
 
